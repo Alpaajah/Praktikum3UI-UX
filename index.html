@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout HTML5</title>
+<style>
+* { box-sizing: border-box; }
+body { max-width:900px; margin:auto; padding:10px; font-family:Verdana,sans-serif; display:grid; grid-template-columns:2fr 1fr; gap:10px; }
+header,nav,article,aside,footer { border:1px solid #333; padding:12px; }
+header,nav,footer { grid-column:1 / -1; }
+header { background:#ffff00; display:flex; align-items:center; gap:12px; }
+nav { background:#99ff22; } nav a { margin-right:20px; color:#000; }
+article { background:#ffcc5c; } section { background:#ffdd5c; border:1px solid #333; padding:0 12px; margin-bottom:10px; }
+aside { background:#00e0c6; } img { max-width:100%; } aside img { display:block; margin-bottom:10px; }
+footer { background:#ffff00; text-align:center; }
+@media (max-width:600px) { body { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><img src="logo.jpg" alt="Logo" width="60"><h1>Belajar Web</h1></header>
+<nav><a href="#html">HTML</a><a href="#css">CSS</a><a href="#git">Git</a></nav>
+<article>
+<h2>Dasar Membuat Website</h2>
+<section id="html"><h3>HTML</h3><p>HTML menyusun struktur halaman: judul, paragraf, gambar, dan tautan. Tag semantik seperti header, nav, dan article membuat strukturnya mudah dibaca.</p></section>
+<section id="css"><h3>CSS</h3><p>CSS mengatur tampilan, mulai dari warna, huruf, hingga tata letak dengan Grid dan Flexbox.</p></section>
+<section id="git"><h3>Git</h3><p>Git mencatat riwayat perubahan kode, lalu GitLab menyimpannya secara online.</p></section>
+</article>
+<aside><h3>Galeri Foto</h3>
+<img src="galeri1.jpg" alt="Foto 1">
+<img src="galeri2.jpg" alt="Foto 2">
+<img src="galeri3.jpg" alt="Foto 3">
+<img src="galeri4.jpg" alt="Foto 4">
+</aside>
+<footer>&copy; 2026 Alfarabie Samudra </footer>
+</body>
+</html>
